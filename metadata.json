@@ -1,0 +1,6 @@
+{
+  "name": "ClassPulse AI",
+  "description": "Privacy-preserving classroom attendance, engagement telemetry, and AI pedagogical reasoning platform built with REST API tools and Gemini.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
